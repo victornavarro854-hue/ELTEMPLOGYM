@@ -51,7 +51,7 @@ p { margin: 0 0 1em; max-width: 38em; }
   background: var(--goma); color: var(--blanco);
 }
 .barra .marco { display: flex; align-items: center; gap: 1.5rem; min-height: 4rem; }
-.marca { display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--titular); font-weight: 800; font-size: 1.5rem; }
+.marca { white-space: nowrap; display: flex; align-items: center; gap: .6rem; text-decoration: none; font-family: var(--titular); font-weight: 800; font-size: 1.5rem; }
 .marca img { width: 2.6rem; height: 2.6rem; }
 .barra nav { margin-left: auto; display: flex; gap: 1.4rem; font-size: .95rem; }
 .barra nav a { text-decoration: none; opacity: .85; }
@@ -241,3 +241,9 @@ p { margin: 0 0 1em; max-width: 38em; }
 .texto-largo ul { padding-left: 1.2rem; }
 .texto-largo li { margin-bottom: .5rem; }
 .fuente { font-size: .9rem; color: var(--texto-suave); border-left: 4px solid var(--violeta); padding-left: 1rem; }
+@media (max-width: 480px) {
+  .barra .marco { gap: .6rem; }
+  .marca { font-size: 1.2rem; gap: .45rem; }
+  .marca img { width: 2.1rem; height: 2.1rem; }
+  .barra .boton { padding: .5rem .75rem; font-size: .88rem; white-space: nowrap; }
+}
