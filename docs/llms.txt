@@ -1,0 +1,18 @@
+# El Templo GYM
+
+> Gimnasio en El Carmen, Jujuy, Argentina, especializado en reducción de peso y bienestar. Musculación, entrenamiento funcional y HIIT con seguimiento profesional y plan alimentario junto a NutriSan.
+
+- Dirección: Formosa 424, El Carmen, Jujuy, Argentina
+- WhatsApp y teléfono: +54 9 388 449-9457
+- Horarios: lunes a viernes, mañana 8 a 12, tarde 14 a 18, noche 18 a 22
+- Instagram: @eltemplogym2026
+- Método: evaluación, diagnóstico, plan (musculación + funcional/HIIT + alimentación junto a NutriSan) y seguimiento con controles periódicos
+- La cuota incluye musculación y funcional. La primera clase es un obsequio para conocer el gimnasio.
+- Profes: Victor Navarro (Lic. en Alto Rendimiento Deportivo, Prof. de Educación Física, nutricionista) y Jesica Tapia
+- Administra: Cooperativa de Trabajo Ltda. DeporVida, Matrícula 67584
+
+## Páginas
+- [Inicio](https://victornavarro854-hue.github.io/eltemplogym/)
+- [Plan para bajar de peso](https://victornavarro854-hue.github.io/eltemplogym/bajar-de-peso.html)
+- [Musculación](https://victornavarro854-hue.github.io/eltemplogym/musculacion.html)
+- [Funcional y HIIT](https://victornavarro854-hue.github.io/eltemplogym/funcional.html)
